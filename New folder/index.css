@@ -1,0 +1,43 @@
+.Title{
+    margin: 0 auto;
+    font-size: 35px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    padding: 0.5px 0;
+}
+
+body{
+    margin: 0;
+    background-color: gray;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    height: auto;
+}
+
+
+.main{
+    max-width: 900px;
+    text-align: justify;
+    font-size: 25px;
+    border-bottom: 2px solid black;
+    margin: auto;
+    padding: 10px 20px 10px 20px;
+}
+
+.btn{
+    display: block;
+    margin: 20px auto 0 auto;
+    border: 2px solid white;
+    border-radius: 20px; 
+    padding: 30px 155px;
+    text-align:center;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: darkgreen;
+}
